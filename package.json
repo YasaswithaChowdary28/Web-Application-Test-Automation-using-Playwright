@@ -1,0 +1,19 @@
+{
+  "name": "playwright-automation-framework",
+  "version": "1.0.0",
+  "description": "Web Application Test Automation Framework using Playwright and JavaScript with Page Object Model",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:chromium": "npx playwright test --project=chromium",
+    "test:firefox": "npx playwright test --project=firefox",
+    "test:webkit": "npx playwright test --project=webkit",
+    "test:headed": "npx playwright test --headed",
+    "report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  },
+  "keywords": ["playwright", "automation", "testing", "pom", "javascript"],
+  "author": "",
+  "license": "ISC"
+}
